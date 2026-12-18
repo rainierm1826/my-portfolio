@@ -262,7 +262,7 @@ export const Projects: Project[] = [
         alt: "MY Aesthetics customer side screenshot",
       },
     ],
-    link: "https://www.myaestheticsbrowstudio.com/",
+    link: "https://my-aesthetics-frontend.onrender.com/",
   },
   {
     slug: "myaesthetics-admin",
